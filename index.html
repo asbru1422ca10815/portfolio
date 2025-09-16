@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#0f172a">
+    <title>My Portfolio</title>
+    <meta name="description" content="Personal portfolio showcasing projects, experience, and contact information.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="site-header" aria-label="Site header">
+        <div class="container header-inner">
+            <a class="brand" href="#home" aria-label="Go to home">MyPortfolio</a>
+
+            <nav class="site-nav" aria-label="Primary">
+                <button class="nav-toggle" aria-expanded="false" aria-controls="nav-menu"
+                    aria-label="Toggle navigation">
+                    <span class="nav-toggle-bar"></span>
+                    <span class="nav-toggle-bar"></span>
+                    <span class="nav-toggle-bar"></span>
+                </button>
+                <ul id="nav-menu" class="nav-menu">
+                    <li><a href="#projects">Projects</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#experience">Experience</a></li>
+                    <li><a href="#skills">Skills</a></li>
+                    <li><a href="#languages">Languages</a></li>
+                    <li><a href="#activities">Extracurricular</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+
+            <div class="header-actions">
+                <div class="accent-picker" role="group" aria-label="Select accent color">
+                    <button class="swatch" data-accent="blue" aria-label="Blue"></button>
+                    <button class="swatch" data-accent="purple" aria-label="Purple"></button>
+                    <button class="swatch" data-accent="emerald" aria-label="Emerald"></button>
+                    <button class="swatch" data-accent="amber" aria-label="Amber"></button>
+                    <button class="swatch" data-accent="rose" aria-label="Rose"></button>
+                </div>
+                <button id="theme-toggle" class="theme-toggle" aria-label="Toggle dark mode" title="Toggle theme">
+                    <span class="theme-icon" aria-hidden="true">🌙</span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main id="main">
+        <section id="home" class="hero" aria-label="Hero">
+            <div class="container hero-inner">
+                <div class="hero-grid">
+                    <div class="hero-copy reveal" data-reveal-delay="0">
+                        <p class="eyebrow">Hello, I'm</p>
+                        <h1 class="title">Your Name</h1>
+                        <p class="subtitle">Frontend Developer • UI Engineer • Problem Solver</p>
+                        <div class="hero-cta">
+                            <a class="btn primary" href="#projects">View Projects</a>
+                            <a class="btn ghost" href="#contact">Contact Me</a>
+                        </div>
+                    </div>
+                    <div class="hero-media reveal" data-reveal-delay="120">
+                        <picture>
+                            <source srcset="assets/hero@2x.webp 2x, assets/hero.webp 1x" type="image/webp">
+                            <img src="assets/hero.jpg" srcset="assets/hero@2x.jpg 2x" alt="Portrait or illustration"
+                                width="640" height="640" loading="eager" />
+                        </picture>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="projects" class="section" aria-labelledby="projects-title">
+            <div class="container">
+                <h2 id="projects-title" class="section-title reveal" data-reveal-delay="0">Projects</h2>
+                <div class="projects-grid">
+                    <article class="card reveal" aria-labelledby="proj1-title" data-reveal-delay="60">
+                        <div class="card-media">
+                            <img src="assets/project-1.jpg" alt="Screenshot of Project One" width="1200" height="630"
+                                loading="lazy" />
+                        </div>
+                        <div class="card-body">
+                            <h3 id="proj1-title" class="card-title">Project One</h3>
+                            <p class="card-text">Short description of what this project does and the tech used.</p>
+                        </div>
+                        <div class="card-footer">
+                            <a class="btn small" href="#" target="_blank" rel="noreferrer">Live</a>
+                            <a class="btn small ghost" href="#" target="_blank" rel="noreferrer">Code</a>
+                        </div>
+                    </article>
+                    <article class="card reveal" aria-labelledby="proj2-title" data-reveal-delay="120">
+                        <div class="card-media">
+                            <img src="assets/project-2.jpg" alt="Screenshot of Project Two" width="1200" height="630"
+                                loading="lazy" />
+                        </div>
+                        <div class="card-body">
+                            <h3 id="proj2-title" class="card-title">Project Two</h3>
+                            <p class="card-text">Brief problem solved, outcome, and role. Stack list.</p>
+                        </div>
+                        <div class="card-footer">
+                            <a class="btn small" href="#" target="_blank" rel="noreferrer">Live</a>
+                            <a class="btn small ghost" href="#" target="_blank" rel="noreferrer">Code</a>
+                        </div>
+                    </article>
+                    <article class="card reveal" aria-labelledby="proj3-title" data-reveal-delay="180">
+                        <div class="card-media">
+                            <img src="assets/project-3.jpg" alt="Screenshot of Project Three" width="1200" height="630"
+                                loading="lazy" />
+                        </div>
+                        <div class="card-body">
+                            <h3 id="proj3-title" class="card-title">Project Three</h3>
+                            <p class="card-text">Key features and metrics. Technologies and responsibilities.</p>
+                        </div>
+                        <div class="card-footer">
+                            <a class="btn small" href="#" target="_blank" rel="noreferrer">Live</a>
+                            <a class="btn small ghost" href="#" target="_blank" rel="noreferrer">Code</a>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section id="about" class="section" aria-labelledby="about-title">
+            <div class="container">
+                <h2 id="about-title" class="section-title reveal" data-reveal-delay="0">About</h2>
+                <div class="two-col reveal" data-reveal-delay="80">
+                    <p>
+                        I build fast, accessible web interfaces with an eye for detail and UX.
+                        I enjoy turning complex problems into simple, beautiful solutions.
+                    </p>
+                    <p>
+                        Currently seeking opportunities to craft delightful user experiences. When not coding,
+                        I explore design systems, typography, and performance optimization.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <section id="experience" class="section" aria-labelledby="experience-title">
+            <div class="container">
+                <h2 id="experience-title" class="section-title reveal" data-reveal-delay="0">Experience</h2>
+                <ul class="timeline">
+                    <li class="timeline-item reveal" data-reveal-delay="60">
+                        <div class="timeline-content">
+                            <h3>Frontend Developer — Company A</h3>
+                            <p class="muted">2023 — Present</p>
+                            <ul>
+                                <li>Shipped responsive SPA used by 50k+ monthly users.</li>
+                                <li>Led accessibility improvements, achieving WCAG AA compliance.</li>
+                            </ul>
+                        </div>
+                    </li>
+                    <li class="timeline-item reveal" data-reveal-delay="120">
+                        <div class="timeline-content">
+                            <h3>UI Engineer — Company B</h3>
+                            <p class="muted">2021 — 2023</p>
+                            <ul>
+                                <li>Built component library and design system tokens.</li>
+                                <li>Reduced bundle size by 35% via code splitting and tree-shaking.</li>
+                            </ul>
+                        </div>
+                    </li>
+                </ul>
+            </div>
+        </section>
+
+        <section id="skills" class="section" aria-labelledby="skills-title">
+            <div class="container">
+                <h2 id="skills-title" class="section-title reveal" data-reveal-delay="0">Skills</h2>
+                <ul class="chip-list reveal" role="list" data-reveal-delay="60">
+                    <li class="chip">HTML</li>
+                    <li class="chip">CSS</li>
+                    <li class="chip">JavaScript</li>
+                    <li class="chip">TypeScript</li>
+                    <li class="chip">React</li>
+                    <li class="chip">Node.js</li>
+                    <li class="chip">Accessibility</li>
+                    <li class="chip">Performance</li>
+                </ul>
+            </div>
+        </section>
+
+        <section id="languages" class="section" aria-labelledby="languages-title">
+            <div class="container">
+                <h2 id="languages-title" class="section-title reveal" data-reveal-delay="0">Languages Known</h2>
+                <ul class="chip-list reveal" role="list" data-reveal-delay="60">
+                    <li class="chip">English</li>
+                    <li class="chip">Spanish</li>
+                    <li class="chip">Hindi</li>
+                </ul>
+            </div>
+        </section>
+
+        <section id="activities" class="section" aria-labelledby="activities-title">
+            <div class="container">
+                <h2 id="activities-title" class="section-title reveal" data-reveal-delay="0">Extracurricular Activities
+                </h2>
+                <ul class="timeline">
+                    <li class="timeline-item reveal" data-reveal-delay="60">
+                        <div class="timeline-content">
+                            <h3>Tech Club Organizer</h3>
+                            <p class="muted">2024 — Present</p>
+                            <ul>
+                                <li>Organized monthly meetups and workshops for 100+ students.</li>
+                            </ul>
+                        </div>
+                    </li>
+                    <li class="timeline-item reveal" data-reveal-delay="120">
+                        <div class="timeline-content">
+                            <h3>Open Source Contributor</h3>
+                            <p class="muted">2023 — Present</p>
+                            <ul>
+                                <li>Contributed UI fixes and docs to community projects.</li>
+                            </ul>
+                        </div>
+                    </li>
+                </ul>
+            </div>
+        </section>
+
+        <section id="contact" class="section" aria-labelledby="contact-title">
+            <div class="container">
+                <h2 id="contact-title" class="section-title reveal" data-reveal-delay="0">Contact</h2>
+                <form class="contact-form reveal" action="https://formspree.io/f/your-id" method="POST"
+                    data-reveal-delay="60">
+                    <div class="grid">
+                        <label>
+                            <span>Name</span>
+                            <input name="name" type="text" placeholder="Jane Doe" required>
+                        </label>
+                        <label>
+                            <span>Email</span>
+                            <input name="email" type="email" placeholder="jane@example.com" required>
+                        </label>
+                    </div>
+                    <label class="full">
+                        <span>Message</span>
+                        <textarea name="message" rows="5" placeholder="Tell me about your project..."
+                            required></textarea>
+                    </label>
+                    <button class="btn primary" type="submit">Send</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer" aria-label="Footer">
+        <div class="container footer-inner">
+            <p class="muted">© <span id="year"></span> Your Name. All rights reserved.</p>
+            <ul class="social" role="list">
+                <li><a href="#" aria-label="GitHub">GitHub</a></li>
+                <li><a href="#" aria-label="LinkedIn">LinkedIn</a></li>
+                <li><a href="#" aria-label="Twitter">Twitter</a></li>
+            </ul>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script>
+        document.getElementById('year').textContent = new Date().getFullYear();
+    </script>
+</body>
+
+</html>
